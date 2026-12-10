@@ -1,0 +1,38 @@
+//    AutoBoxing and UnBoxing Concept
+
+
+
+public class AutoBoxing {
+    static void main() {
+        // AutoBoxing
+
+        int x = 10;
+        Integer y = new Integer(10); // AutoBoxing
+        // Internelly work
+        /*
+        class Integer{
+        int value;
+        // Constructor
+        static Integer valueOf(int x){
+
+        }
+         */
+
+         System.out.println(x);
+         System.out.println(y);
+
+        // UnBoxing
+         Integer a = Integer.valueOf(20); // Integer class // AutoBoxing
+        int b = a;// UnBoxing
+
+         System.out.println(a);
+        System.out.println(b);
+
+       //  Integer x = 50;  AutoBoxing
+        int z = 50;
+        printInteger(z);
+    }
+    static void printInteger(Integer z){
+        System.out.println(z);
+    }
+}
